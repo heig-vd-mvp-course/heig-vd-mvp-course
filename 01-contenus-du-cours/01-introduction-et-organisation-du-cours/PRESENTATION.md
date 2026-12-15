@@ -11,7 +11,7 @@ header:
   "[**Introduction et organisation du cours**][contenu-complet-sur-github]"
 footer:
   "[**HEIG-VD**](https://heig-vd.ch) - [MVP Course
-  2025-2026](https://github.com/heig-vd-mvp-course/heig-vd-mvp-course) - [CC
+  2026-2027](https://github.com/heig-vd-mvp-course/heig-vd-mvp-course) - [CC
   BY-SA 4.0][license]"
 headingDivider: 6
 ---
