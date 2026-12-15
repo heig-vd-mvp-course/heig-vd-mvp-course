@@ -52,12 +52,12 @@ Ce travail est sous licence [CC BY-SA 4.0][license].
   - [Séance 7 - Partie 2](#séance-7---partie-2)
   - [Séance 8](#séance-8)
   - [Séance 9](#séance-9)
-  - [Séance 10](#séance-10)
   - [Séance 11](#séance-11)
+  - [Séance 12](#séance-12)
   - [Séance 13](#séance-13)
   - [Séance 14](#séance-14)
   - [Séance 15](#séance-15)
-  - [Séance 16](#séance-16)
+  - [Séance 15+1](#séance-151)
 
 ## Objectifs
 
@@ -508,8 +508,8 @@ La grille d'évaluation du rapport final est la suivante :
 
 Votre travail doit être remis comme suit :
 
-- Rapport final : 07.06.2026 23h59
-- Produit final : 14.06.2026 23h59
+- Rapport final : 13.06.2027 23h59
+- Produit final : 20.06.2027 23h59
 
 Le résultat final du rapport devra être rendu à l'aide d'un e-mail aux personnes
 qui enseignent. Cet e-mail devra contenir :
@@ -1621,7 +1621,7 @@ il est recommandé pour la prochaine fois de :
 - Partager votre projet autour de vous selon les canaux de communication
   identifiés.
 
-### Séance 10
+### Séance 11
 
 **Réaliser des maquettes avant de développer**
 
@@ -1632,7 +1632,7 @@ il est recommandé pour la prochaine fois de :
 > **Ressources annexes**
 >
 > - Autres formats :
->   [Présentation (web)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/presentation.html#séance-10)
+>   [Présentation (web)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/presentation.html#séance-11)
 >   ·
 >   [Présentation (PDF)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/02-projet-libre-presentation.pdf)
 >
@@ -1704,7 +1704,7 @@ il est recommandé pour la prochaine fois de :
 - Finaliser les maquettes de l'application.
 - Continuer à promouvoir et récolter des retours sur votre projet.
 
-### Séance 11
+### Séance 12
 
 **Identifier une stack technologique adaptée**
 
@@ -1715,7 +1715,7 @@ il est recommandé pour la prochaine fois de :
 > **Ressources annexes**
 >
 > - Autres formats :
->   [Présentation (web)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/presentation.html#séance-11)
+>   [Présentation (web)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/presentation.html#séance-12)
 >   ·
 >   [Présentation (PDF)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/02-projet-libre-presentation.pdf)
 >
@@ -2040,7 +2040,7 @@ il est recommandé pour la prochaine fois de :
 - Finaliser le rapport avec les tests utilisateurs que vous avez effectués.
 - Préparer la présentation finale de votre projet.
 
-### Séance 16
+### Séance 15+1
 
 **Présenter et rendre le projet libre**
 
@@ -2051,7 +2051,7 @@ il est recommandé pour la prochaine fois de :
 > **Ressources annexes**
 >
 > - Autres formats :
->   [Présentation (web)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/presentation.html#séance-16)
+>   [Présentation (web)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/presentation.html#séance-151)
 >   ·
 >   [Présentation (PDF)](https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/02-projet-libre-presentation.pdf)
 >

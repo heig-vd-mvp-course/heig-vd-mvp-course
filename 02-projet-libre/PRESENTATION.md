@@ -9,7 +9,7 @@ url: https://heig-vd-mvp-course.github.io/heig-vd-mvp-course/02-projet-libre/pre
 header: "[**Projet libre**][contenu-complet-sur-github]"
 footer:
   "[**HEIG-VD**](https://heig-vd.ch) - [MVP Course
-  2025-2026](https://github.com/heig-vd-mvp-course/heig-vd-mvp-course) - [CC
+  2026-2027](https://github.com/heig-vd-mvp-course/heig-vd-mvp-course) - [CC
   BY-SA 4.0][license]"
 headingDivider: 6
 ---
@@ -640,7 +640,7 @@ il est recommandé pour la prochaine fois de :
   identifiés.
 - Récolter des retours et itérer sur votre projet en fonction de ces retours.
 
-### Séance 10
+### Séance 11
 
 <!-- _class: lead -->
 
@@ -675,7 +675,7 @@ il est recommandé pour la prochaine fois de :
 - Finaliser les maquettes de l'application.
 - Continuer à promouvoir et récolter des retours sur votre projet.
 
-### Séance 11
+### Séance 12
 
 <!-- _class: lead -->
 
@@ -822,7 +822,7 @@ il est recommandé pour la prochaine fois de :
 - Finaliser le rapport avec les tests utilisateurs que vous avez effectués.
 - Préparer la présentation finale de votre projet.
 
-### Séance 16
+### Séance 15+1
 
 <!-- _class: lead -->
 
